@@ -1,3 +1,5 @@
+
+
 # XRechnung XML Generator
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
@@ -51,7 +53,7 @@ To generate XML files using the tool:
 To add a new UBL template, follow these steps:
 
 1. Create a template in the `/templates/` folder with the format `ubl-VERSION_NUMBER-xrechnung-template.xml`.
-2. Add the version number to the array on line 81 of `main.py`:
+2. Add the version number to the array on line 85 of `main.py`:
     ```python
     self.selectUblVersion.addItems(['3.0.1', 'VERSION_NUMBER'])
     ```
